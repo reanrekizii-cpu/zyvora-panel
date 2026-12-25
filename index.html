@@ -1,1 +1,57 @@
-
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZYVORA PANEL</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0b100e;color:#f2f5f2;font-family:Arial,sans-serif}
+header{padding:22px;background:#121a15;border-bottom:1px solid #29372d}
+.logo{color:#8cbd91;font-size:25px;font-weight:bold}
+main{padding:20px;max-width:650px;margin:auto}
+.card{background:#151f19;border:1px solid #304336;border-radius:15px;padding:18px;margin:15px 0}
+h2{font-size:21px}
+small{color:#aab7ac}
+nav{display:flex;gap:9px;flex-wrap:wrap;margin:18px 0}
+nav button,button{background:#263b2c;color:white;border:1px solid #48664c;padding:12px;border-radius:9px}
+button:active{opacity:.7}
+input,select{width:100%;padding:13px;margin:9px 0;background:#0c130e;color:white;border:1px solid #405345;border-radius:8px}
+.green{color:#9bc99e}
+footer{text-align:center;color:#89978b;padding:25px}
+</style>
+</head>
+<body>
+<header><div class="logo">ZYVORA PANEL</div><small>Personal Dashboard</small></header>
+<main>
+<h2>Dashboard</h2>
+<div class="card"><small>Selamat datang di</small><h2 class="green">ZYVORA PANEL</h2><p>Panel pengelolaan promosi dan pertumbuhan media sosial.</p></div>
+<div class="card"><small>Saldo demo</small><h2 class="green">Rp 0</h2><small>Saldo simulasi, bukan uang sungguhan.</small></div>
+<nav>
+<button onclick="show('home')">Beranda</button>
+<button onclick="show('service')">Layanan</button>
+<button onclick="show('history')">Riwayat</button>
+</nav>
+<section id="home" class="card"><h2>Selamat datang!</h2><p>Kelola ide konten, jadwal posting, dan perkembangan akun media sosialmu.</p></section>
+<section id="service" class="card" hidden>
+<h2>Layanan</h2>
+<p>Perencanaan konten Instagram</p>
+<p>Strategi promosi organik</p>
+<p>Analisis performa akun</p>
+<p>Kalender posting</p>
+</section>
+<section id="history" class="card" hidden>
+<h2>Riwayat aktivitas</h2>
+<p>Belum ada aktivitas.</p>
+</section>
+</main>
+<footer>ZYVORA PANEL © 2026</footer>
+<script>
+function show(id){
+['home','service','history'].forEach(x=>{
+document.getElementById(x).hidden=x!==id;
+});
+}
+</script>
+</body>
+</html>
